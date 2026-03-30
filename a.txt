@@ -1,3 +1,7 @@
 666
 hello
+<<<<<<< HEAD
 master-change
+=======
+test-change
+>>>>>>> test
